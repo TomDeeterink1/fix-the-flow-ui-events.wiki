@@ -36,7 +36,7 @@ Bij deze derde interactie is het de bedoeling dat de button ( er gebeurd iets, h
 Bij deze derde interactie is het de bedoeling dat de button steeds verspringt als er op wordt geklikt, hierna moet de button weer normaal gaan.
 [Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-9-try-to-click-me)
 ***
-### Interactie 10
+### Interactie 10 Destruction
 Bij deze derde interactie is het de bedoeling dat de button alle andere buttons verwijderd als er op geklikt wordt, dit is permanent.
 [Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-10-destruction)
 ***
