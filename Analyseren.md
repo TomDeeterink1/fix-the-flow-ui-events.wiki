@@ -4,8 +4,9 @@ Hieronder vindt je alle interacties die zijn uitgewerkt met een korte beschrijvi
 Bij deze eerste interactie is het de bedoeling dat de button gaat "bibberen", hierna moet de button weer normaal gaan.
 [Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-bibberen)
 ***
-### Interactie 2
-
+### Interactie 2 Spin the button
+Bij deze tweede interactie is het de bedoeling dat de button gaat "spinnen" op hover, hierna moet de button weer normaal gaan.
+[Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-spin-the-button)
 ***
 ### Interactie 3
 
