@@ -8,8 +8,9 @@ Bij deze eerste interactie is het de bedoeling dat de button gaat "bibberen", hi
 Bij deze tweede interactie is het de bedoeling dat de button gaat "spinnen" op hover, hierna moet de button weer normaal gaan.
 [Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-spin-the-button)
 ***
-### Interactie 3
-
+### Interactie 3 Float up
+Bij deze derde interactie is het de bedoeling dat de button gaat "floaten" op hover, hierna moet de button weer normaal gaan.
+[Link naar design](https://github.com/TomDeeterink1/fix-the-flow-ui-events/wiki/Ontwerpen-en-bedenken#schets-ui-event-spin-the-button)
 ***
 ### Interactie 4
 
